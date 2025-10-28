@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>UserHub | Discover Amazing People</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="/src/styles.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="nav-links">
+                <span>UserHub</span>
+                <a>Discover Amazing People</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h2>Connect with Professionals</h2>
+                <p>
+                    Browse through our curated directory of talented professionals. Find the perfect match for your
+                    project or network.
+                </p>
+                <div class="search-controls-container">
+                    <div class="search-box">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" id="filterInput" placeholder="Search by name...">
+                        <button id="sortButton" class="sort-button">
+                            <i class="fas fa-sort"></i> Sort by Length
+                        </button>
+                    </div>
+                </div>
+
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-value" id="totalUsersCount">0</span> Users found
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="favoritesCount">0</span> Favorites
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="totalProfilesCount">0</span> Total Profiles
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section id="userList" class="user-grid">
+                <p class="loading-message">Loading data... ⏳</p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo-section">
+                    <div class="logo">
+                        <i class="fas fa-user-tie"></i> UserHub
+                    </div>
+                    <p>
+                        Your ultimate directory for connecting with talented professionals. Grow your network, discover
+                        opportunities.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 UserHub. All rights reserved.</p>
+                <p>Made with ❤️ for developers</p>
+            </div>
+        </footer>
+
+        <script type="module" src="./dist/main.js"></script>
+    </body>
+
+</html>
